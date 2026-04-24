@@ -15,6 +15,7 @@
     var $menuToggle = $("[data-menu-toggle]");
     var $accordion = $("[data-accordion]");
     var $slider = $("[data-slider]");
+    var $tabs = $("[data-tabs]");
     var $dropdowns = $("[data-dropdown]");
     var prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
@@ -127,6 +128,24 @@
       $(window).on("resize", updateTrackPosition);
     });
 
+    // Tabs: переключаем активную кнопку и связанную панель в блоке услуги.
+    $tabs.each(function () {
+      var $root = $(this);
+      var $buttons = $root.find("[data-tab-target]");
+      var $panels = $root.find("[role='tabpanel']");
+
+      $buttons.on("click", function () {
+        var targetId = $(this).attr("data-tab-target");
+        var $targetPanel = $("#" + targetId);
+
+        $buttons.removeClass("is-active").attr("aria-selected", "false");
+        $panels.removeClass("is-active").attr("hidden", true);
+
+        $(this).addClass("is-active").attr("aria-selected", "true");
+        $targetPanel.addClass("is-active").removeAttr("hidden");
+      });
+    });
+
     if (!prefersReducedMotion) {
       var revealGroups = [
         { selector: ".hero__content", direction: "left" },
@@ -137,7 +156,7 @@
         { selector: ".service .service-panel", direction: "zoom" },
         { selector: ".cases .section__head", direction: "left" },
         { selector: ".cases .case-card", direction: "zoom" },
-        { selector: ".faq .faq__copy", direction: "left" },
+        { selector: ".faq .faq__content", direction: "left" },
         { selector: ".faq .faq__visual", direction: "right" },
         { selector: ".form-section .lead-form", direction: "zoom" },
         { selector: ".footer-top", direction: "zoom" },

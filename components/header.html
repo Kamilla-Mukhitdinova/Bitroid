@@ -1,7 +1,7 @@
 <header class="site-header">
   <div class="container container--wide site-header__inner">
-    <a class="site-header__brand brand" href="#" aria-label="Битроид — на главную">
-      <img class="brand__logo" src="assets/images/logo-bitroid.png" alt="Битроид">
+    <a class="site-header__brand brand" href="#" aria-label="Битроид — на главную" itemprop="url">
+      <img class="brand__logo" src="assets/images/logo-bitroid.png" alt="Битроид" itemprop="logo">
     </a>
 
     <button class="site-header__burger" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
@@ -11,45 +11,55 @@
       <span class="visually-hidden">Открыть меню</span>
     </button>
 
-    <nav class="site-header__nav" id="site-menu">
+    <nav class="site-header__nav" id="site-menu" itemscope itemtype="https://schema.org/SiteNavigationElement">
       <div class="site-header__item" data-dropdown>
-        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">Услуги</button>
+        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+          <span itemprop="name">Услуги</span>
+        </button>
         <div class="site-header__dropdown">
-          <a href="#hero">Создание сайтов</a>
-          <a href="#service">SEO-продвижение</a>
-          <a href="#form">Коммерческое предложение</a>
+          <a href="#hero" itemprop="url">Создание сайтов</a>
+          <a href="#service" itemprop="url">SEO-продвижение</a>
+          <a href="#form" itemprop="url">Коммерческое предложение</a>
         </div>
       </div>
       <div class="site-header__item" data-dropdown>
-        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">Продукты</button>
+        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+          <span itemprop="name">Продукты</span>
+        </button>
         <div class="site-header__dropdown">
-          <a href="#recommend">Интернет-магазины</a>
-          <a href="#recommend">Корпоративные сайты</a>
-          <a href="#cases">CRM-решения</a>
+          <a href="#recommend" itemprop="url">Интернет-магазины</a>
+          <a href="#recommend" itemprop="url">Корпоративные сайты</a>
+          <a href="#cases" itemprop="url">CRM-решения</a>
         </div>
       </div>
       <div class="site-header__item" data-dropdown>
-        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">Готовые решения</button>
+        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+          <span itemprop="name">Готовые решения</span>
+        </button>
         <div class="site-header__dropdown">
-          <a href="#service">SEO-структура</a>
-          <a href="#cases">Лидогенерация</a>
-          <a href="#faq">Запуск под ключ</a>
+          <a href="#service" itemprop="url">SEO-структура</a>
+          <a href="#cases" itemprop="url">Лидогенерация</a>
+          <a href="#faq" itemprop="url">Запуск под ключ</a>
         </div>
       </div>
       <div class="site-header__item" data-dropdown>
-        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">Кейсы и проекты</button>
+        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+          <span itemprop="name">Кейсы и проекты</span>
+        </button>
         <div class="site-header__dropdown">
-          <a href="#cases">Строительство</a>
-          <a href="#cases">Медицина</a>
-          <a href="#cases">B2B</a>
+          <a href="#cases" itemprop="url">Строительство</a>
+          <a href="#cases" itemprop="url">Медицина</a>
+          <a href="#cases" itemprop="url">B2B</a>
         </div>
       </div>
       <div class="site-header__item" data-dropdown>
-        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">О нас</button>
+        <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+          <span itemprop="name">О нас</span>
+        </button>
         <div class="site-header__dropdown">
-          <a href="#faq">Частые вопросы</a>
-          <a href="#form">Контакты</a>
-          <a href="#recommend">Подход к работе</a>
+          <a href="#faq" itemprop="url">Частые вопросы</a>
+          <a href="#form" itemprop="url">Контакты</a>
+          <a href="#recommend" itemprop="url">Подход к работе</a>
         </div>
       </div>
     </nav>

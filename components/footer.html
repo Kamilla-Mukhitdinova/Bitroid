@@ -1,65 +1,88 @@
-<footer class="site-footer" itemscope itemtype="https://schema.org/Organization">
+<footer class="site-footer">
   <div class="container">
     <section class="footer-top">
       <div class="footer-top__content">
-        <p class="section__eyebrow">Единая платформа</p>
         <h2 class="section__title">Единая платформа — максимум эффективности</h2>
-        <p class="section__lead">Запускаем сайт, аналитику, SEO и обработку заявок как единую систему, а не набор разрозненных услуг.</p>
+        <p class="section__lead">Забудьте о множестве разрозненных сервисов и приложений.</p>
       </div>
-      <a class="button button--small" href="#form">Получить консультацию</a>
+      <div class="footer-top__aside">
+        <a class="button footer-top__button" href="#form">Получить косультацию</a>
+        <img class="footer-top__figure" src="assets/images/footer-figure.png" alt="">
+      </div>
     </section>
 
-    <div class="site-footer__grid">
+    <div class="site-footer__grid" itemscope itemtype="https://schema.org/Organization">
+      <meta itemprop="name" content="Битроид">
       <meta itemprop="logo" content="https://bitroid.kz/local/templates/bitroid/assets/logo.svg">
       <div class="site-footer__col">
-        <a class="brand brand--footer" href="#">
-          <img class="brand__logo brand__logo--footer" src="assets/images/logo-bitroid.png" alt="Битроид">
-        </a>
-        <p class="site-footer__text">Создаём сайты, которые помогают бизнесу расти из поиска и превращают трафик в заявки.</p>
+        <div class="site-footer__mark" itemprop="url" aria-label="Битроид">
+          <img class="site-footer__mark-image" src="assets/images/logo-bitroid.png" alt="Битроид" itemprop="logo">
+        </div>
         <div class="site-footer__contacts">
-          <a href="tel:+77000000000">+7 (700) 000-00-00</a>
-          <a href="mailto:info@bitroid.kz">info@bitroid.kz</a>
-          <span>Алматы, Казахстан</span>
+          <a href="tel:+74954142808" itemprop="telephone">+7 (495) 414 28 08</a>
+          <a href="mailto:b24@bitroid.ru" itemprop="email">b24@bitroid.ru</a>
+          <span itemprop="address">428038, Чувашская республика, г. Чебоксары, ул. Мате Залка, д. 10, офис 1</span>
         </div>
         <div class="site-footer__socials">
-          <a href="https://wa.me/77000000000" itemprop="sameAs" aria-label="WhatsApp">WA</a>
-          <a href="https://t.me/bitroid" itemprop="sameAs" aria-label="Telegram">TG</a>
-          <a href="https://instagram.com/bitroid" itemprop="sameAs" aria-label="Instagram">IN</a>
-          <a href="https://youtube.com/@bitroid" itemprop="sameAs" aria-label="YouTube">YT</a>
+          <a href="https://vk.com" itemprop="sameAs" aria-label="VK">
+            <img src="assets/images/social-vk.png" alt="">
+          </a>
+          <a href="https://t.me/bitroid" itemprop="sameAs" aria-label="Telegram">
+            <img src="assets/images/social-telegram.png" alt="">
+          </a>
+          <a href="https://youtube.com/@bitroid" itemprop="sameAs" aria-label="YouTube">
+            <img src="assets/images/social-youtube.png" alt="">
+          </a>
         </div>
       </div>
 
       <div class="site-footer__col">
-        <h3 class="site-footer__title">Услуги</h3>
         <ul class="site-footer__menu">
-          <li><a href="#hero">Создание сайтов</a></li>
-          <li><a href="#service">SEO-продвижение</a></li>
+          <li><a href="#recommend">О компании</a></li>
+          <li><a href="#form">Контакты</a></li>
+          <li><a href="#cases">Отзывы</a></li>
+          <li><a href="#">Новости</a></li>
+          <li><a href="#">Статьи</a></li>
+          <li><a href="#">Акции</a></li>
+          <li><a href="#faq">Вопрос-ответ</a></li>
+          <li><a href="#">Оплата</a></li>
+        </ul>
+      </div>
+
+      <div class="site-footer__col">
+        <ul class="site-footer__menu">
+          <li><a href="#">Внедрение CRM</a></li>
+          <li><a href="#hero">Создание сайта</a></li>
+          <li><a href="#">Перенос сайта</a></li>
+          <li><a href="#">Поддержка сайтов</a></li>
+          <li><a href="#">Решения для государственных организаций</a></li>
+          <li><a href="#">Обучение</a></li>
           <li><a href="#cases">Автоматизация</a></li>
+          <li><a href="#">Интеграция и настройка</a></li>
         </ul>
       </div>
 
       <div class="site-footer__col">
-        <h3 class="site-footer__title">Компания</h3>
         <ul class="site-footer__menu">
-          <li><a href="#recommend">О нас</a></li>
-          <li><a href="#cases">Кейсы</a></li>
-          <li><a href="#faq">Вопросы</a></li>
+          <li><a href="#">1С Битрикс лицензия</a></li>
+          <li><a href="#">Продление лицензий</a></li>
+          <li class="site-footer__menu-strong"><a href="#">Для партнеров</a></li>
+          <li class="site-footer__menu-strong"><a href="#">Вакансии</a></li>
         </ul>
       </div>
 
       <div class="site-footer__col">
-        <h3 class="site-footer__title">Для клиента</h3>
         <ul class="site-footer__menu">
-          <li><a href="#form">Оставить заявку</a></li>
-          <li><a href="#">Политика конфиденциальности</a></li>
-          <li><a href="#">Пользовательское соглашение</a></li>
+          <li><a href="#">ОКВЭД</a></li>
+          <li><a href="#">дополнительная инфа как в реестре</a></li>
         </ul>
       </div>
     </div>
 
     <div class="site-footer__bottom">
-      <span>© 2026 Битроид. Все права защищены.</span>
-      <span>Разработка и SEO под ключ</span>
+      <span>2026©Bitroid <br>Все права защищены</span>
+      <a href="#">Политика конфиденциальности</a>
+      <a href="#">Пользовательское соглашение</a>
     </div>
   </div>
 </footer>

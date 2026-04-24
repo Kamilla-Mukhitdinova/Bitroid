@@ -2,7 +2,7 @@
   <nav class="breadcrumbs" aria-label="Хлебные крошки">
     <a class="breadcrumbs__home" href="#">Главная</a>
     <span>/</span>
-    <a href="#"></a>
+    <a href="#">Услуги</a>
     <span>/</span>
     <a href="#">Создание сайтов</a>
     <span>/</span>
@@ -52,7 +52,7 @@
       </article>
       <article class="info-card">
         <h3 class="info-card__title">Сфера услуг</h3>
-        <p class="info-card__text">Создание и продвижение продающих сайтов. Делаем специализированные сайты под SEO-запросы. Прорабатываем структуру под гео-запросы</p>
+        <p class="info-card__text">Создание и продвижение продающих сайтов. Делаем специализированные сайты под SEO-запросы. Прорабатываем структуру под гео-запросы.</p>
         <img class="info-card__image" src="assets/images/case-b2b-connect.jpg" alt="Пример сайта сферы услуг">
       </article>
       <article class="info-card">
@@ -67,40 +67,49 @@
 <section class="section service" id="service">
   <div class="container">
     <div class="section__head">
-      <p class="section__eyebrow">Что входит</p>
       <h2 class="section__title">Что входит в услугу по созданию сайта с продвижением в поисковых системах</h2>
-      <p class="section__lead">Работаем поэтапно, чтобы сайт был не просто красивым, а действительно давал позиции, трафик и заявки.</p>
+      <p class="section__lead">Мы подходим к проекту комплексно: создание и оптимизация сайта идут параллельно, чтобы ваш ресурс сразу после запуска был готов привлекать органический трафик. Все работы разделены на два взаимосвязанных стека.</p>
     </div>
 
-    <div class="service-tabs" data-tabs>
-      <div class="service-tabs__controls" role="tablist" aria-label="Этапы работ">
-        <button class="service-tabs__button is-active" type="button" role="tab" aria-selected="true" data-tab-target="stage-dev">Этап 1: Разработка</button>
-        <button class="service-tabs__button" type="button" role="tab" aria-selected="false" data-tab-target="stage-seo">Этап 2: SEO-оптимизация</button>
-      </div>
+    <div class="service-stack">
+      <article class="service-panel service-panel--development">
+          <h3 class="service-panel__title">Стек 1: Разработка</h3>
+          <p class="service-panel__text">Закладываем технический фундамент, от которого зависит скорость, стабильность и дальнейшая масштабируемость ресурса. Оптимизация и разработка сайтов для нас — это не просто код, а продуманная архитектура.</p>
 
-      <div class="service-tabs__panels">
-        <article class="service-panel is-active" id="stage-dev" role="tabpanel">
-          <h3 class="service-panel__title">Этап 1: Разработка</h3>
-          <p class="service-panel__text">Собираем фундамент проекта: структура, UX, контентные блоки, адаптивная вёрстка и удобные сценарии захвата заявки.</p>
-          <ul class="service-panel__list">
-            <li>Брифинг, анализ конкурентов и целевой аудитории.</li>
-            <li>Прототипирование ключевых экранов и продающей структуры.</li>
-            <li>UI-вёрстка на HTML5/CSS3 с адаптацией под мобильные устройства.</li>
-            <li>Подключение форм, микроразметки, карты, контактов и аналитики.</li>
-          </ul>
+          <div class="service-panel__group">
+            <h4 class="service-panel__subtitle">Бэкенд:</h4>
+            <ul class="service-panel__list">
+              <li>Проектируем структуру базы данных.</li>
+              <li>Настраиваем серверную часть под высокие нагрузки.</li>
+              <li>Реализуем гибкую систему управления контентом.</li>
+            </ul>
+          </div>
+
+          <div class="service-panel__group">
+            <h4 class="service-panel__subtitle">Вёрстка:</h4>
+            <ul class="service-panel__list">
+              <li>Верстаем сайт по стандартам HTML5/CSS3 — поисковые роботы легко считывают структуру страницы.</li>
+              <li>Адаптируем интерфейс под все устройства — мобильная версия проходит проверку Google Mobile-Friendly, что положительно влияет на ранжирование.</li>
+              <li>Оптимизируем фронтенд-код для высокой скорости загрузки.</li>
+            </ul>
+          </div>
         </article>
 
-        <article class="service-panel" id="stage-seo" role="tabpanel" hidden>
-          <h3 class="service-panel__title">Этап 2: SEO-оптимизация</h3>
-          <p class="service-panel__text">Подготавливаем сайт к росту: чистая техническая база, семантика, посадочные страницы и контроль качества индексации.</p>
+        <article class="service-panel service-panel--seo">
+          <h3 class="service-panel__title">Стек 2: SEO-оптимизация</h3>
+          <p class="service-panel__text">Параллельно с разработкой мы проводим SEO-оптимизацию сайта под ключ.</p>
           <ul class="service-panel__list">
-            <li>Сбор семантического ядра и распределение запросов по страницам.</li>
-            <li>Оптимизация мета-тегов, заголовков, текстов и внутренних ссылок.</li>
-            <li>Техническая проверка скорости, адаптива и индексации.</li>
-            <li>Подготовка рекомендаций для дальнейшего роста трафика.</li>
+            <li>Собираем семантическое ядро, анализируем поисковые запросы вашей тематики, отбираем релевантные ключевые слова.</li>
+            <li>Группируем запросы по смыслу и распределяем по страницам сайта, чтобы каждая отвечала на конкретный запрос пользователя.</li>
+            <li>Составляем Robots.txt — закрываем от индексации служебные страницы и открываем важный контент.</li>
+            <li>Генерируем карту сайта (Sitemap.xml) для ускорения индексации новых страниц и отслеживания структуры ресурса поисковиками.</li>
+            <li>Размечаем контент через Schema.org, чтобы повысить кликабельность.</li>
+            <li>Настраиваем ссылки в соцсетях через Open Graph.</li>
+            <li>Настраиваем 301-редиректы для сохранения ссылочного веса.</li>
+            <li>Формируем понятные человеку адреса страниц — это улучшает восприятие ссылки и ранжирование.</li>
+            <li>Указываем канонические адреса через Canonical.</li>
           </ul>
         </article>
-      </div>
     </div>
   </div>
 </section>
@@ -109,36 +118,51 @@
   <div class="container">
     <div class="section__head section__head--split">
       <div>
-        <p class="section__eyebrow">Кейсы</p>
         <h2 class="section__title">Кейсы и проекты</h2>
-        <p class="section__lead">Показываем решения, где сайт стал частью системы продаж, а не просто витриной.</p>
+        <p class="section__lead">Помогаем бизнесам решать задачи максимально эффективно</p>
       </div>
-      <a class="button button--small" href="#form">Обсудить ваш кейс</a>
+      <a class="button cases__cta" href="#form">Смотреть все кейсы</a>
     </div>
 
     <div class="cases-slider" data-slider>
       <button class="cases-slider__nav cases-slider__nav--prev" type="button" aria-label="Предыдущий кейс" data-slider-prev></button>
-      <div class="cases-slider__track" data-slider-track>
-        <article class="case-card">
-          <span class="case-card__tag">Автоматизация продаж</span>
-          <h3 class="case-card__title">Строительная компания</h3>
-          <p class="case-card__text">Запустили сайт с SEO-структурой и связали заявки с CRM.</p>
-        </article>
-        <article class="case-card case-card--accent">
-          <span class="case-card__tag">SEO + контент</span>
-          <h3 class="case-card__title">Застройщик</h3>
-          <p class="case-card__text">Сделали посадочные страницы под коммерческие запросы.</p>
-        </article>
-        <article class="case-card">
-          <span class="case-card__tag">B2B-платформа</span>
-          <h3 class="case-card__title">Промышленный сервис</h3>
-          <p class="case-card__text">Повысили качество лидов за счёт новой структуры и понятных CTA.</p>
-        </article>
-        <article class="case-card">
-          <span class="case-card__tag">Локальное SEO</span>
-          <h3 class="case-card__title">Медицинский центр</h3>
-          <p class="case-card__text">Собрали доверительный сайт с формами, отзывами и блоком врачей.</p>
-        </article>
+      <div class="cases-slider__viewport">
+        <div class="cases-slider__track" data-slider-track>
+          <article class="case-card case-card--accent case-card--left is-active" data-slide>
+            <div class="case-card__glow" aria-hidden="true"></div>
+            <div class="case-card__symbol" aria-hidden="true"></div>
+            <div class="case-card__content">
+              <span class="case-card__tag">Автоматизация</span>
+              <h3 class="case-card__title">Автоматизация процессов для строительной компании</h3>
+            </div>
+          </article>
+          <article class="case-card case-card--center" data-slide>
+            <div class="case-card__glow" aria-hidden="true"></div>
+            <div class="case-card__symbol" aria-hidden="true"></div>
+            <div class="case-card__content">
+              <span class="case-card__tag">Корпоративные порталы</span>
+              <h3 class="case-card__title">Стройхолдинг</h3>
+              <p class="case-card__text">Ускорили выполнение задач строительной компании на 20%.</p>
+              <a class="case-card__link" href="#form">Читать кейс</a>
+            </div>
+          </article>
+          <article class="case-card case-card--right" data-slide>
+            <div class="case-card__glow" aria-hidden="true"></div>
+            <div class="case-card__symbol" aria-hidden="true"></div>
+            <div class="case-card__content">
+              <span class="case-card__tag">Автоматизация</span>
+              <h3 class="case-card__title">Автоматизация процессов для строительной компании</h3>
+            </div>
+          </article>
+          <article class="case-card case-card--extra" data-slide>
+            <div class="case-card__glow" aria-hidden="true"></div>
+            <div class="case-card__symbol" aria-hidden="true"></div>
+            <div class="case-card__content">
+              <span class="case-card__tag">B2B-платформа</span>
+              <h3 class="case-card__title">Цифровая платформа для промышленного сервиса</h3>
+            </div>
+          </article>
+        </div>
       </div>
       <button class="cases-slider__nav cases-slider__nav--next" type="button" aria-label="Следующий кейс" data-slider-next></button>
     </div>
@@ -147,17 +171,17 @@
       <button class="is-active" type="button" aria-label="Слайд 1"></button>
       <button type="button" aria-label="Слайд 2"></button>
       <button type="button" aria-label="Слайд 3"></button>
+      <button type="button" aria-label="Слайд 4"></button>
     </div>
   </div>
 </section>
 
 <section class="section faq" id="faq">
   <div class="container faq__grid">
-    <div>
-      <div class="section__head">
-        <p class="section__eyebrow">FAQ</p>
+    <div class="faq__content">
+      <div class="section__head faq__head">
         <h2 class="section__title">Часто задаваемые вопросы</h2>
-        <p class="section__lead">Собрали ответы на вопросы, которые обычно волнуют перед запуском сайта с SEO.</p>
+        <p class="section__lead">Собрали ответы на самые частые вопросы наших клиентов</p>
       </div>
 
       <div class="faq-list" data-accordion>
@@ -171,10 +195,10 @@
         </article>
         <article class="faq-item">
           <button class="faq-item__question" type="button" aria-expanded="false">
-            Нужно ли готовить ТЗ самостоятельно?
+            Нужно ли платить за ссылки?
           </button>
           <div class="faq-item__answer" hidden>
-            <p>Нет. Мы помогаем собрать требования, уточняем цели, предлагаем структуру и сами формируем рабочее ТЗ по итогам брифа.</p>
+            <p>Не всегда. Мы оцениваем нишу, конкуренцию и текущее состояние сайта, после чего предлагаем стратегию продвижения: где-то хватает внутренней оптимизации и контента, а где-то имеет смысл подключать аккуратную внешнюю ссылочную поддержку.</p>
           </div>
         </article>
         <article class="faq-item">
@@ -194,13 +218,13 @@
           </div>
         </article>
       </div>
-
     </div>
 
     <div class="faq__visual" aria-hidden="true">
-      <div class="faq__shape faq__shape--ring"></div>
-      <div class="faq__shape faq__shape--cube"></div>
-      <div class="faq__shape faq__shape--dot"></div>
+      <a class="faq__more" href="#form">Читать все ответы на вопросы</a>
+      <div class="faq__art">
+        <img class="faq__image" src="assets/images/faq-visual.png" alt="">
+      </div>
     </div>
   </div>
 </section>
@@ -209,15 +233,13 @@
   <div class="container">
     <div class="lead-form">
       <div class="lead-form__media" aria-hidden="true">
-        <div class="device device--desktop"></div>
-        <div class="device device--mobile"></div>
+        <img class="lead-form__image" src="assets/images/lead-offer-device.png" alt="">
       </div>
 
       <div class="lead-form__body">
-        <div class="section__head">
-          <p class="section__eyebrow">Заявка</p>
-          <h2 class="section__title">Получите коммерческое предложение</h2>
-          <p class="section__lead">Оставьте контакты, и мы подготовим предложение по срокам, этапам и стоимости проекта.</p>
+        <div class="section__head lead-form__head">
+          <h2 class="section__title">Получите коммерческое<br>предложение</h2>
+          <p class="section__lead">Закажите предварительный SEO-аудит вашей ниши и КП на разработку</p>
         </div>
 
         <form class="form" action="#" method="post">
@@ -232,17 +254,16 @@
             </label>
             <label class="form__field form__field--full">
               <span class="visually-hidden">Ссылка на сайт</span>
-              <input type="url" name="site" placeholder="Ссылка на сайт или нишу">
+              <input type="url" name="site" placeholder="Ссылка на сайт">
             </label>
           </div>
-          <label class="form__agree">
-            <input type="checkbox" name="agree" checked required>
-            <span>Согласен на обработку персональных данных</span>
-          </label>
           <div class="form__actions">
-            <button class="button" type="submit">Получить предложение</button>
-            <a class="button button--ghost" href="https://wa.me/77000000000">Написать в WhatsApp</a>
+            <button class="button lead-form__submit" type="submit">Получить консультацию</button>
           </div>
+          <label class="form__agree form__agree--offer">
+            <input type="checkbox" name="agree" required>
+            <span>Нажимая на кнопку «Отправить», вы соглашаетесь с <a href="#">Правилами обработки персональных данных</a> и <a href="#">Политикой конфиденциальности</a></span>
+          </label>
         </form>
       </div>
     </div>
