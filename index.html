@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="ru" itemscope itemtype="https://schema.org/WebSite">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta http-equiv="Content-Language" content="ru">
+  <meta http-equiv="Cache-Control" content="no-cache">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="format-detection" content="telephone=no">
+  <meta name="robots" content="index, follow">
+  <meta name="description" content="Создание сайта под ключ с SEO-продвижением, аналитикой, контентом и поддержкой на единой платформе Битроид.">
+  <meta name="theme-color" content="#22b36b">
+  <title>Создание сайта под ключ с SEO-продвижением | Битроид</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/main.css">
+</head>
+<body class="page">
+  <div class="site-shell" itemprop="publisher" itemscope itemtype="https://schema.org/Organization">
+    <!-- Header: отдельный файл продублирован в components/header.html для интеграции в шаблон -->
+    <header class="site-header">
+      <div class="container container--wide site-header__inner">
+        <a class="site-header__brand brand" href="#" aria-label="Битроид — на главную" itemprop="url">
+          <img class="brand__logo" src="assets/images/logo-bitroid.png" alt="Битроид" itemprop="logo">
+        </a>
+
+        <button class="site-header__burger" type="button" aria-expanded="false" aria-controls="site-menu" data-menu-toggle>
+          <span></span>
+          <span></span>
+          <span></span>
+          <span class="visually-hidden">Открыть меню</span>
+        </button>
+
+        <nav class="site-header__nav" id="site-menu" itemscope itemtype="https://schema.org/SiteNavigationElement">
+          <div class="site-header__item" data-dropdown>
+            <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+              <span itemprop="name">Услуги</span>
+            </button>
+            <div class="site-header__dropdown">
+              <a href="#hero" itemprop="url">Создание сайтов</a>
+              <a href="#service" itemprop="url">SEO-продвижение</a>
+              <a href="#form" itemprop="url">Коммерческое предложение</a>
+            </div>
+          </div>
+          <div class="site-header__item" data-dropdown>
+            <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+              <span itemprop="name">Продукты</span>
+            </button>
+            <div class="site-header__dropdown">
+              <a href="#recommend" itemprop="url">Интернет-магазины</a>
+              <a href="#recommend" itemprop="url">Корпоративные сайты</a>
+              <a href="#cases" itemprop="url">CRM-решения</a>
+            </div>
+          </div>
+          <div class="site-header__item" data-dropdown>
+            <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+              <span itemprop="name">Готовые решения</span>
+            </button>
+            <div class="site-header__dropdown">
+              <a href="#service" itemprop="url">SEO-структура</a>
+              <a href="#cases" itemprop="url">Лидогенерация</a>
+              <a href="#faq" itemprop="url">Запуск под ключ</a>
+            </div>
+          </div>
+          <div class="site-header__item" data-dropdown>
+            <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+              <span itemprop="name">Кейсы и проекты</span>
+            </button>
+            <div class="site-header__dropdown">
+              <a href="#cases" itemprop="url">Строительство</a>
+              <a href="#cases" itemprop="url">Медицина</a>
+              <a href="#cases" itemprop="url">B2B</a>
+            </div>
+          </div>
+          <div class="site-header__item" data-dropdown>
+            <button class="site-header__link site-header__link--drop" type="button" aria-expanded="false">
+              <span itemprop="name">О нас</span>
+            </button>
+            <div class="site-header__dropdown">
+              <a href="#faq" itemprop="url">Частые вопросы</a>
+              <a href="#form" itemprop="url">Контакты</a>
+              <a href="#recommend" itemprop="url">Подход к работе</a>
+            </div>
+          </div>
+        </nav>
+
+        <a class="site-header__phone" href="tel:+74954142808">+7 (495) 414 28 08</a>
+
+        <form class="site-header__search search-form" role="search">
+          <label class="visually-hidden" for="header-search">Поиск по сайту</label>
+          <input class="search-form__input visually-hidden" id="header-search" type="search" name="q" placeholder="Поиск">
+          <button class="search-form__button search-form__button--icon" type="submit" aria-label="Искать"></button>
+        </form>
+
+        <a class="button button--small site-header__cta" href="#form">Обсудить проект</a>
+      </div>
+    </header>
+
+    <main class="page__content">
+      <div class="container container--wide">
+        <nav class="breadcrumbs" aria-label="Хлебные крошки">
+          <a class="breadcrumbs__home" href="#">Главная</a>
+          <span>/</span>
+          <a href="#">Услуги</a>
+          <span>/</span>
+          <a href="#">Создание сайтов</a>
+          <span>/</span>
+          <span>Сайт+SEO</span>
+        </nav>
+      </div>
+
+      <!-- Main content: дубликат вынесен в content.html для bitrix include/подключения -->
+      <section class="hero section" id="hero">
+        <div class="container container--wide hero__grid">
+          <div class="hero__content">
+            <h1 class="hero__title">
+              <span class="hero__title-line hero__title-line--primary">Создание сайта под&nbsp;ключ</span>
+              <span class="hero__title-line">с&nbsp;SEO-продвижением</span>
+            </h1>
+            <p class="hero__text">
+              Разработка сайтов с учётом требований по SEO-продвижению с гарантией топовых позиций
+              в поиске. Создаём веб-проекты, которые максимально быстро занимают верхние позиции
+              в поисковиках. Проводим оптимизацию перед запуском, чтобы вам не приходилось менять
+              контент и мета-теги после старта.
+            </p>
+            <div class="hero__actions">
+              <a class="button" href="#form">Заказать</a>
+              <a class="hero__link" href="#form">Рассчитать стоимость</a>
+            </div>
+          </div>
+
+          <div class="hero__visual" aria-hidden="true">
+            <img class="hero__image" src="assets/images/group-47.png" alt="">
+          </div>
+        </div>
+      </section>
+
+      <section class="section recommend" id="recommend">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title section__title--recommend">
+              <span class="section__title-line section__title-line--primary">Кому рекомендуем выбрать создание сайтов</span>
+              <span class="section__title-line">с SEO-раскруткой</span>
+            </h2>
+          </div>
+
+          <div class="recommend__grid">
+            <article class="info-card">
+              <h3 class="info-card__title">Интернет-магазин</h3>
+              <p class="info-card__text">Создание и продвижение интернет-магазинов. Проектируем структуру фильтров под нечастотные запросы. Внедрим умный фильтр для SEO-тегов.</p>
+              <img class="info-card__image" src="assets/images/case-maximum.jpg" alt="Пример интернет-магазина">
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">Сфера услуг</h3>
+              <p class="info-card__text">Создание и продвижение продающих сайтов. Делаем специализированные сайты под SEO-запросы. Прорабатываем структуру под гео-запросы.</p>
+              <img class="info-card__image" src="assets/images/case-b2b-connect.jpg" alt="Пример сайта сферы услуг">
+            </article>
+            <article class="info-card">
+              <h3 class="info-card__title">B2B-сайты</h3>
+              <p class="info-card__text">Разработка и продвижение сайтов компаний, специализирующихся на предоставлении услуг корпоративному сегменту.</p>
+              <img class="info-card__image" src="assets/images/case-value-solutions.jpg" alt="Пример B2B-сайта">
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section service" id="service">
+        <div class="container">
+          <div class="section__head">
+            <h2 class="section__title">Что входит в услугу по созданию сайта с продвижением в поисковых системах</h2>
+            <p class="section__lead">Мы подходим к проекту комплексно: создание и оптимизация сайта идут параллельно, чтобы ваш ресурс сразу после запуска был готов привлекать органический трафик. Все работы разделены на два взаимосвязанных стека.</p>
+          </div>
+
+          <div class="service-stack">
+            <article class="service-panel service-panel--development">
+              <h3 class="service-panel__title">Стек 1: Разработка</h3>
+              <p class="service-panel__text">Закладываем технический фундамент, от которого зависит скорость, стабильность и дальнейшая масштабируемость ресурса. Оптимизация и разработка сайтов для нас — это не просто код, а продуманная архитектура.</p>
+
+              <div class="service-panel__group">
+                <h4 class="service-panel__subtitle">Бэкенд:</h4>
+                <ul class="service-panel__list">
+                  <li>Проектируем структуру базы данных.</li>
+                  <li>Настраиваем серверную часть под высокие нагрузки.</li>
+                  <li>Реализуем гибкую систему управления контентом.</li>
+                </ul>
+              </div>
+
+              <div class="service-panel__group">
+                <h4 class="service-panel__subtitle">Вёрстка:</h4>
+                <ul class="service-panel__list">
+                  <li>Верстаем сайт по стандартам HTML5/CSS3 — поисковые роботы легко считывают структуру страницы.</li>
+                  <li>Адаптируем интерфейс под все устройства — мобильная версия проходит проверку Google Mobile-Friendly, что положительно влияет на ранжирование.</li>
+                  <li>Оптимизируем фронтенд-код для высокой скорости загрузки.</li>
+                </ul>
+              </div>
+            </article>
+
+            <article class="service-panel service-panel--seo">
+              <h3 class="service-panel__title">Стек 2: SEO-оптимизация</h3>
+              <p class="service-panel__text">Параллельно с разработкой мы проводим SEO-оптимизацию сайта под ключ.</p>
+              <ul class="service-panel__list">
+                <li>Собираем семантическое ядро, анализируем поисковые запросы вашей тематики, отбираем релевантные ключевые слова.</li>
+                <li>Группируем запросы по смыслу и распределяем по страницам сайта, чтобы каждая отвечала на конкретный запрос пользователя.</li>
+                <li>Составляем Robots.txt — закрываем от индексации служебные страницы и открываем важный контент.</li>
+                <li>Генерируем карту сайта (Sitemap.xml) для ускорения индексации новых страниц и отслеживания структуры ресурса поисковиками.</li>
+                <li>Размечаем контент через Schema.org, чтобы повысить кликабельность.</li>
+                <li>Настраиваем ссылки в соцсетях через Open Graph.</li>
+                <li>Настраиваем 301-редиректы для сохранения ссылочного веса.</li>
+                <li>Формируем понятные человеку адреса страниц — это улучшает восприятие ссылки и ранжирование.</li>
+                <li>Указываем канонические адреса через Canonical.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section cases" id="cases">
+        <div class="container">
+          <div class="section__head section__head--split">
+            <div>
+              <h2 class="section__title">Кейсы и проекты</h2>
+              <p class="section__lead">Помогаем бизнесам решать задачи максимально эффективно</p>
+            </div>
+            <a class="button cases__cta" href="#form">Смотреть все кейсы</a>
+          </div>
+
+          <div class="cases-slider" data-slider>
+            <button class="cases-slider__nav cases-slider__nav--prev" type="button" aria-label="Предыдущий кейс" data-slider-prev></button>
+            <div class="cases-slider__viewport">
+              <div class="cases-slider__track" data-slider-track>
+                <article class="case-card case-card--accent case-card--left is-active" data-slide>
+                  <div class="case-card__glow" aria-hidden="true"></div>
+                  <div class="case-card__symbol" aria-hidden="true"></div>
+                  <div class="case-card__content">
+                    <span class="case-card__tag">Автоматизация</span>
+                    <h3 class="case-card__title">Автоматизация процессов для строительной компании</h3>
+                  </div>
+                </article>
+                <article class="case-card case-card--center" data-slide>
+                  <div class="case-card__glow" aria-hidden="true"></div>
+                  <div class="case-card__symbol" aria-hidden="true"></div>
+                  <div class="case-card__content">
+                    <span class="case-card__tag">Корпоративные порталы</span>
+                    <h3 class="case-card__title">Стройхолдинг</h3>
+                    <p class="case-card__text">Ускорили выполнение задач строительной компании на 20%.</p>
+                    <a class="case-card__link" href="#form">Читать кейс</a>
+                  </div>
+                </article>
+                <article class="case-card case-card--right" data-slide>
+                  <div class="case-card__glow" aria-hidden="true"></div>
+                  <div class="case-card__symbol" aria-hidden="true"></div>
+                  <div class="case-card__content">
+                    <span class="case-card__tag">Автоматизация</span>
+                    <h3 class="case-card__title">Автоматизация процессов для строительной компании</h3>
+                  </div>
+                </article>
+                <article class="case-card case-card--extra" data-slide>
+                  <div class="case-card__glow" aria-hidden="true"></div>
+                  <div class="case-card__symbol" aria-hidden="true"></div>
+                  <div class="case-card__content">
+                    <span class="case-card__tag">B2B-платформа</span>
+                    <h3 class="case-card__title">Цифровая платформа для промышленного сервиса</h3>
+                  </div>
+                </article>
+              </div>
+            </div>
+            <button class="cases-slider__nav cases-slider__nav--next" type="button" aria-label="Следующий кейс" data-slider-next></button>
+          </div>
+
+          <div class="cases-slider__pagination" data-slider-pagination>
+            <button class="is-active" type="button" aria-label="Слайд 1"></button>
+            <button type="button" aria-label="Слайд 2"></button>
+            <button type="button" aria-label="Слайд 3"></button>
+            <button type="button" aria-label="Слайд 4"></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section faq" id="faq">
+        <div class="container faq__grid">
+          <div class="faq__content">
+            <div class="section__head faq__head">
+              <h2 class="section__title">Часто задаваемые вопросы</h2>
+              <p class="section__lead">Собрали ответы на самые частые вопросы наших клиентов</p>
+            </div>
+
+            <div class="faq-list" data-accordion>
+              <article class="faq-item is-open">
+                <button class="faq-item__question" type="button" aria-expanded="true">
+                  Чем SEO-сайт отличается от обычного?
+                </button>
+                <div class="faq-item__answer">
+                  <p>SEO-сайт заранее проектируется под поисковый спрос: структура, мета-теги, контентные блоки, скорость загрузки и техническая база продумываются ещё до запуска.</p>
+                </div>
+              </article>
+              <article class="faq-item">
+                <button class="faq-item__question" type="button" aria-expanded="false">
+                  Нужно ли платить за ссылки?
+                </button>
+                <div class="faq-item__answer" hidden>
+                  <p>Не всегда. Мы оцениваем нишу, конкуренцию и текущее состояние сайта, после чего предлагаем стратегию продвижения: где-то хватает внутренней оптимизации и контента, а где-то имеет смысл подключать аккуратную внешнюю ссылочную поддержку.</p>
+                </div>
+              </article>
+              <article class="faq-item">
+                <button class="faq-item__question" type="button" aria-expanded="false">
+                  Что такое SEO-структура?
+                </button>
+                <div class="faq-item__answer" hidden>
+                  <p>Это логика страниц и разделов, построенная на семантике: под категории, услуги, геозапросы и сценарии пользователя создаются отдельные посадочные страницы.</p>
+                </div>
+              </article>
+              <article class="faq-item">
+                <button class="faq-item__question" type="button" aria-expanded="false">
+                  Сколько стоит создание и продвижение сайта?
+                </button>
+                <div class="faq-item__answer" hidden>
+                  <p>Стоимость зависит от состава работ, числа шаблонов, глубины структуры и объёма SEO. Ниже можно оставить заявку, и мы подготовим коммерческое предложение.</p>
+                </div>
+              </article>
+            </div>
+
+          </div>
+
+          <div class="faq__visual" aria-hidden="true">
+            <a class="faq__more" href="#form">Читать все ответы на вопросы</a>
+            <div class="faq__art">
+              <img class="faq__image" src="assets/images/faq-visual.png" alt="">
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section form-section" id="form">
+        <div class="container">
+          <div class="lead-form">
+            <div class="lead-form__media" aria-hidden="true">
+              <img class="lead-form__image" src="assets/images/lead-offer-device.png" alt="">
+            </div>
+
+            <div class="lead-form__body">
+              <div class="section__head lead-form__head">
+                <h2 class="section__title">Получите коммерческое<br>предложение</h2>
+                <p class="section__lead">Закажите предварительный SEO-аудит вашей ниши и КП на разработку</p>
+              </div>
+
+              <form class="form" action="#" method="post">
+                <div class="form__grid">
+                  <label class="form__field">
+                    <span class="visually-hidden">Ваше имя</span>
+                    <input type="text" name="name" placeholder="Ваше имя" required>
+                  </label>
+                  <label class="form__field">
+                    <span class="visually-hidden">Телефон</span>
+                    <input type="tel" name="phone" placeholder="+7 (999) 999-99-99" required>
+                  </label>
+                  <label class="form__field form__field--full">
+                    <span class="visually-hidden">Ссылка на сайт</span>
+                    <input type="url" name="site" placeholder="Ссылка на сайт">
+                  </label>
+                </div>
+                <div class="form__actions">
+                  <button class="button lead-form__submit" type="submit">Получить консультацию</button>
+                </div>
+                <label class="form__agree form__agree--offer">
+                  <input type="checkbox" name="agree" required>
+                  <span>Нажимая на кнопку «Отправить», вы соглашаетесь с <a href="#">Правилами обработки персональных данных</a> и <a href="#">Политикой конфиденциальности</a></span>
+                </label>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer: отдельный файл продублирован в components/footer.html для интеграции в шаблон -->
+    <footer class="site-footer">
+      <div class="container">
+        <section class="footer-top">
+          <div class="footer-top__content">
+            <h2 class="section__title">Единая платформа — максимум эффективности</h2>
+            <p class="section__lead">Забудьте о множестве разрозненных сервисов и приложений.</p>
+          </div>
+          <div class="footer-top__aside">
+            <a class="button footer-top__button" href="#form">Получить косультацию</a>
+            <img class="footer-top__figure" src="assets/images/footer-figure.png" alt="">
+          </div>
+        </section>
+
+        <div class="site-footer__grid" itemscope itemtype="https://schema.org/Organization">
+          <meta itemprop="logo" content="https://bitroid.kz/local/templates/bitroid/assets/logo.svg">
+          <div class="site-footer__col">
+            <div class="site-footer__mark" itemprop="url" aria-label="Битроид">
+              <img class="site-footer__mark-image" src="assets/images/logo-bitroid.png" alt="Битроид" itemprop="logo">
+            </div>
+            <div class="site-footer__contacts">
+              <a href="tel:+74954142808" itemprop="telephone">+7 (495) 414 28 08</a>
+              <a href="mailto:b24@bitroid.ru" itemprop="email">b24@bitroid.ru</a>
+              <span itemprop="address">428038, Чувашская республика, г. Чебоксары, ул. Мате Залка, д. 10, офис 1</span>
+            </div>
+            <div class="site-footer__socials">
+              <a href="https://vk.com" itemprop="sameAs" aria-label="VK">
+                <img src="assets/images/social-vk.png" alt="">
+              </a>
+              <a href="https://t.me/bitroid" itemprop="sameAs" aria-label="Telegram">
+                <img src="assets/images/social-telegram.png" alt="">
+              </a>
+              <a href="https://youtube.com/@bitroid" itemprop="sameAs" aria-label="YouTube">
+                <img src="assets/images/social-youtube.png" alt="">
+              </a>
+            </div>
+          </div>
+
+          <div class="site-footer__col">
+            <ul class="site-footer__menu">
+              <li><a href="#recommend">О компании</a></li>
+              <li><a href="#form">Контакты</a></li>
+              <li><a href="#cases">Отзывы</a></li>
+              <li><a href="#">Новости</a></li>
+              <li><a href="#">Статьи</a></li>
+              <li><a href="#">Акции</a></li>
+              <li><a href="#faq">Вопрос-ответ</a></li>
+              <li><a href="#">Оплата</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__col">
+            <ul class="site-footer__menu">
+              <li><a href="#">Внедрение CRM</a></li>
+              <li><a href="#hero">Создание сайта</a></li>
+              <li><a href="#">Перенос сайта</a></li>
+              <li><a href="#">Поддержка сайтов</a></li>
+              <li><a href="#">Решения для государственных организаций</a></li>
+              <li><a href="#">Обучение</a></li>
+              <li><a href="#cases">Автоматизация</a></li>
+              <li><a href="#">Интеграция и настройка</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__col">
+            <ul class="site-footer__menu">
+              <li><a href="#">1С Битрикс лицензия</a></li>
+              <li><a href="#">Продление лицензий</a></li>
+              <li class="site-footer__menu-strong"><a href="#">Для партнеров</a></li>
+              <li class="site-footer__menu-strong"><a href="#">Вакансии</a></li>
+            </ul>
+          </div>
+
+          <div class="site-footer__col">
+            <ul class="site-footer__menu">
+              <li><a href="#">ОКВЭД</a></li>
+              <li><a href="#">дополнительная инфа как в реестре</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="site-footer__bottom">
+          <span>2026©Bitroid <br> 
+                Все права защищены</span>
+          <a href="#">Политика конфиденциальности</a>
+          <a href="#">Пользовательское соглашение</a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
